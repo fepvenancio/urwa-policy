@@ -12,4 +12,4 @@
 
 - `npm run erc:assets` copies `contracts/interfaces/`, `contracts/example/` and `contracts/test/` into `erc/assets/eip-8473/contracts/`, leaving out the 0.8.20 build probe.
 - The draft's asset links (`../assets/eip-8473/...`) point at this folder's contents once it is copied into ethereum/ERCs, and do not resolve in this repository. The folder is gitignored.
-- The assets are MIT, as ERC-7943's own reference implementation is, except the copy of ERC-7943's interface, which keeps its CC0.
+- The assets are CC0 1.0, like the ERC, as the editor's review of pull request 2128 required.
