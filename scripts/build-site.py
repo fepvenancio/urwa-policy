@@ -125,9 +125,9 @@ def spec_header(meta, sha):
 <p class="eyebrow">Specification · generated from <a href="{REPO}/blob/{sha}/{DRAFT}"><code>{DRAFT}</code></a></p>
 <h1>ERC-{html.escape(meta['eip'])}: {html.escape(meta['title'])}</h1>
 <p class="lede">{html.escape(meta['description'])}</p>
-<p class="note">This is the draft in this repository, rendered at the commit in the footer. The copy under review is in
-<a href="https://github.com/ethereum/ERCs/pull/2128">ethereum/ERCs#2128</a>. Once that pull request merges, the canonical
-copy will be at eips.ethereum.org/EIPS/eip-{html.escape(meta['eip'])}.</p>
+<p class="note">This is the draft in this repository, rendered at the commit in the footer. The published copy is at
+<a href="https://eips.ethereum.org/EIPS/eip-{html.escape(meta['eip'])}">eips.ethereum.org/EIPS/eip-{html.escape(meta['eip'])}</a>.
+A change lands here first, so this page can be ahead of it.</p>
 <div class="table-wrap"><table class="eip-header">
 {rows}
 </table></div>

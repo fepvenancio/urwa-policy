@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Assembles erc/assets/eip-8473/ from contracts/, in the layout the draft's asset links expect.
-# Run before opening the pull request to ethereum/ERCs, then copy erc/assets/eip-8473/ next to the ERC file.
+# Run before opening a pull request to ethereum/ERCs, then copy the contents of erc/assets/eip-8473/ into assets/erc-8473/ there.
 set -euo pipefail
 
 root="$(cd "$(dirname "$0")/.." && pwd)"

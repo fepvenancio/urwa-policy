@@ -1,6 +1,6 @@
 # The ERC draft
 
-[`eip-draft_urwa_policy.md`](eip-draft_urwa_policy.md) is the draft submitted to ethereum/ERCs in [pull request 2128](https://github.com/ethereum/ERCs/pull/2128). That pull request carries a copy, as `ERCS/erc-8473.md` with assets in `assets/erc-8473/`. Until it merges, a change here has to be made there too. It carries EIP-1's CC0 waiver, and [`LICENSE`](LICENSE) in this folder holds the CC0 text.
+[`eip-draft_urwa_policy.md`](eip-draft_urwa_policy.md) is the draft of ERC-8473. [Pull request 2128](https://github.com/ethereum/ERCs/pull/2128) merged a copy into ethereum/ERCs on 2026-11-27, as `ERCS/erc-8473.md` with assets in `assets/erc-8473/`, and it is published at [eips.ethereum.org/EIPS/eip-8473](https://eips.ethereum.org/EIPS/eip-8473). A change lands here first, then goes to ethereum/ERCs in a new pull request. The draft carries EIP-1's CC0 waiver, and [`LICENSE`](LICENSE) in this folder holds the CC0 text.
 
 ## Keeping it in sync
 

@@ -7,7 +7,7 @@ A draft ERC and its reference implementation. The ERC defines how an [ERC-7943](
 - **Pre-flight.** The same policy answers the token's ERC-7943 `canSend`, `canReceive` and `canTransfer`. `canTransfer` must give the same decision as the transfer, mint or burn it predicts, leaving the base standard's validations and access control aside.
 - **State.** A policy that keeps state observes completed movements through an authenticated `afterTransfer`.
 
-**Status:** draft, submitted as ERC-8473 in [ethereum/ERCs#2128](https://github.com/ethereum/ERCs/pull/2128). Nothing here is audited.
+**Status:** ERC-8473 is a Draft, published at [eips.ethereum.org/EIPS/eip-8473](https://eips.ethereum.org/EIPS/eip-8473) since [ethereum/ERCs#2128](https://github.com/ethereum/ERCs/pull/2128) merged on 2026-11-27. It can still change. Nothing here is audited.
 
 A guide with user stories and diagrams, and the draft rendered as a page, are at [fepvenancio.github.io/urwa-policy](https://fepvenancio.github.io/urwa-policy/).
 
@@ -20,7 +20,7 @@ A guide with user stories and diagrams, and the draft rendered as a page, are at
 | [`contracts/example/`](contracts/example) | `ExampleToken` (ERC-20 + ERC-7943 through this ERC), `ExampleExecutorToken` (the same token with a settlement channel for signed instructions) and `ExamplePolicy` (allowlist + holder cap), each with its unit tests |
 | [`contracts/test/`](contracts/test) | Conformance and integration tests, faulty policies used by them, and test helpers |
 | [`scripts/check-erc.py`](scripts/check-erc.py) | Checks that the draft's Solidity blocks match `contracts/`, and that its links and header follow EIP-1 |
-| [`scripts/build-erc-assets.sh`](scripts/build-erc-assets.sh) | Assembles `erc/assets/eip-8473/` for the pull request to ethereum/ERCs |
+| [`scripts/build-erc-assets.sh`](scripts/build-erc-assets.sh) | Assembles `erc/assets/eip-8473/` for a pull request to ethereum/ERCs |
 
 ## Commands
 
